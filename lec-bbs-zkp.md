@@ -17,7 +17,7 @@ _class: title
 <br>
 光成滋生
 <br>
-last update: 2026/11/10
+last update: 2026/11/27
 
 # 概要
 ## 目的
@@ -176,7 +176,7 @@ last update: 2026/11/10
   - 日本のカード代替電磁的記録では30日ごとに再発行
   - ただし発行者の負荷は高い
 
-# unlinkability （追跡不可能性）とは
+# unlinkability （連結不可能性・リンク不能性）
 ## あちこちのサービスで利用したときに追跡されないこと
 - 検証のために相手に渡すデータがいつも同じだと追跡される
 ![w:500px](images/sd-jwt.drawio.svg)
@@ -221,7 +221,7 @@ last update: 2026/11/10
 - $\text{Open}(gpk, ok, m, σ)→\Set{i, ⊥}$: 開示者（$ok$ を所持）が署名者の身元を開示
 ### グループ署名特有の要件
 - 匿名性: 開示者以外は署名者が誰か分からない
-- 追跡可能性: 開示者は署名者を特定できる（BBS署名はこの機能を除外した）
+- 追跡可能性(traceability): 開示者は署名者を特定できる（BBS署名はこの機能を除外した）
 
 # BBS署名の原型
 ## Boneh, Boyen, Shacham, "[Short Group Signatures](https://link.springer.com/chapter/10.1007/978-3-540-28628-8_3)", CRYPTO'04
